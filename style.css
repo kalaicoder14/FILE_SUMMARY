@@ -1,0 +1,344 @@
+/* =====================================================
+   IMPORT FONT
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =====================================================
+   MAIN APP
+===================================================== */
+
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp{
+    background: linear-gradient(135deg,#0F172A,#208abb,#2563EB);
+    background-attachment: fixed;
+}
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.block-container{
+
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(15px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    margin-top:25px;
+
+    margin-bottom:25px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:0 8px 30px rgba(0,0,0,.35);
+
+}
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+h2,h3{
+
+    color:white;
+
+}
+
+/* =====================================================
+   PARAGRAPH
+===================================================== */
+
+p,label{
+
+    color:white !important;
+
+}
+
+/* =====================================================
+   FILE UPLOADER
+===================================================== */
+
+[data-testid="stFileUploader"]{
+
+    background:rgba(255,255,255,.10);
+
+    border:2px dashed #38BDF8;
+
+    border-radius:15px;
+
+    padding:20px;
+
+}
+
+[data-testid="stFileUploader"]:hover{
+
+    border-color:#4055ce;
+
+}
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+/* =====================================================
+   DOWNLOAD BUTTON
+===================================================== */
+
+.stDownloadButton>button{
+
+    width:100%;
+
+    background:#10B981;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.stDownloadButton>button:hover{
+
+    background:#059669;
+
+}
+
+/* =====================================================
+   METRICS
+===================================================== */
+
+[data-testid="metric-container"]{
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:15px;
+
+    padding:15px;
+
+    border:1px solid rgba(255,255,255,.20);
+
+    box-shadow:0 4px 15px rgba(0,0,0,.25);
+
+}
+
+[data-testid="metric-container"] label{
+
+    color:white !important;
+
+}
+
+[data-testid="metric-container"] div{
+
+    color:white;
+
+}
+
+/* =====================================================
+   TEXT AREA
+===================================================== */
+
+textarea{
+
+    border-radius:12px !important;
+
+    border:2px solid #91a7c2 !important;
+
+    background:#8faecc !important;
+
+    color:#111827 !important;
+
+}
+
+/* =====================================================
+   SELECT BOX
+===================================================== */
+
+div[data-baseweb="select"]{
+
+    background:rgb(17, 15, 15);
+
+    border-radius:10px;
+
+}
+
+/* =====================================================
+   RADIO BUTTON
+===================================================== */
+
+.stRadio{
+
+    background:rgba(255,255,255,.08);
+
+    padding:10px;
+
+    border-radius:10px;
+
+}
+
+/* =====================================================
+   SLIDER
+===================================================== */
+
+.stSlider{
+
+    padding-top:10px;
+
+}
+
+/* =====================================================
+   EXPANDER
+===================================================== */
+
+details{
+
+    background:rgba(255,255,255,.10);
+
+    border-radius:10px;
+
+    padding:10px;
+
+}
+
+/* =====================================================
+   CODE BLOCK
+===================================================== */
+
+pre{
+
+    border-radius:10px;
+
+}
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.stSuccess{
+
+    border-radius:12px;
+
+}
+
+/* =====================================================
+   INFO MESSAGE
+===================================================== */
+
+.stInfo{
+
+    border-radius:12px;
+
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#CBD5E1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1E40AF;
+
+}
+
+/* =====================================================
+   HORIZONTAL LINE
+===================================================== */
+
+hr{
+
+    border:1px solid rgba(255,255,255,.20);
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:768px){
+
+.block-container{
+
+    padding:20px;
+
+}
+
+h1{
+
+    font-size:30px;
+
+}
+
+}
